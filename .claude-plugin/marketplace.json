@@ -1,0 +1,13 @@
+{
+  "name": "arx-plugins",
+  "owner": {
+    "name": "Maddix Mhn"
+  },
+  "plugins": [
+    {
+      "name": "arx-os",
+      "source": "./plugins/arx-os",
+      "description": "Open and control ARX screens: 3D anatomy, live globe, board, engineering, science."
+    }
+  ]
+}

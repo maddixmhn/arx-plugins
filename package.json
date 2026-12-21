@@ -1,0 +1,19 @@
+{
+  "name": "arx-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "arx-mcp": "plugins/arx-os/server.mjs"
+  },
+  "files": [
+    "plugins/arx-os/server.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

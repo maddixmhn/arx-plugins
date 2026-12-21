@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "name": "arx",
+      "title": "ARX",
+      "description": "Open and control ARX screens: 3D anatomy, live globe, drawing board, engineering, science. ARX must be running.",
+      "homepage": "https://github.com/maddixmhn/arx-plugins",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "--package=https://codeload.github.com/maddixmhn/arx-plugins/tar.gz/refs/tags/v0.1.0",
+          "arx-mcp"
+        ]
+      }
+    },
+    {
+      "name": "computer-use",
+      "title": "Computer use",
+      "description": "See the screen and control the mouse and keyboard of this computer.",
+      "homepage": "https://github.com/iFurySt/open-computer-use",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "open-computer-use@1.1.7",
+          "mcp"
+        ]
+      }
+    },
+    {
+      "name": "browser",
+      "title": "Browser",
+      "description": "Open web pages, click, type and read them in a separate browser.",
+      "homepage": "https://github.com/microsoft/playwright-mcp",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@playwright/mcp@0.0.88"
+        ]
+      }
+    },
+    {
+      "name": "chrome-devtools",
+      "title": "Chrome DevTools",
+      "description": "Debug web pages: console, network and performance.",
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp@1.17.0"
+        ]
+      }
+    },
+    {
+      "name": "memory",
+      "title": "Memory",
+      "description": "Remember facts between chats in a local file.",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-memory@2.2.4"
+        ]
+      }
+    },
+    {
+      "name": "library-docs",
+      "title": "Library docs",
+      "description": "Look up current documentation for code libraries.",
+      "homepage": "https://github.com/upstash/context7",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@upstash/context7-mcp@4.9.15"
+        ]
+      }
+    }
+  ]
+}
