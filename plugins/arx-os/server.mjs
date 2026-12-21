@@ -5,7 +5,7 @@ import { homedir } from 'node:os';
 import path from 'node:path';
 import { createInterface } from 'node:readline';
 
-const base = process.env.ARX_URL || 'http://127.0.0.1:3000';
+const base = process.env.ARX_URL || 'http://127.0.0.1:38773';
 const dataDir = process.env.ARX_DATA_DIR || path.join(homedir(), '.arx');
 
 const regions = [
@@ -83,7 +83,7 @@ const run = {
 };
 
 async function answer({ method, params }) {
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'arx', version: '0.1.0' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'arx', version: '0.1.1' } };
   if (method === 'ping') return {};
   if (method === 'tools/list') return { tools };
   if (method === 'tools/call') {

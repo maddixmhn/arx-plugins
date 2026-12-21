@@ -16,13 +16,13 @@ claude plugin install arx-os@arx-plugins
 **Codex**
 
 ```sh
-codex mcp add arx -- npx -y --package=https://codeload.github.com/maddixmhn/arx-plugins/tar.gz/refs/tags/v0.1.0 arx-mcp
+codex mcp add arx -- npx -y --package=https://codeload.github.com/maddixmhn/arx-plugins/tar.gz/refs/tags/v0.1.1 arx-mcp
 ```
 
 **OpenCode**, in `opencode.json`
 
 ```json
-{ "mcp": { "arx": { "type": "local", "command": ["npx", "-y", "--package=https://codeload.github.com/maddixmhn/arx-plugins/tar.gz/refs/tags/v0.1.0", "arx-mcp"] } } }
+{ "mcp": { "arx": { "type": "local", "command": ["npx", "-y", "--package=https://codeload.github.com/maddixmhn/arx-plugins/tar.gz/refs/tags/v0.1.1", "arx-mcp"] } } }
 ```
 
 ## Add a plugin
