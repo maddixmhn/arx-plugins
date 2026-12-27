@@ -1,4 +1,17 @@
-# ARX plugins
+<div align="center">
+
+<img src="./.github/arx-mark-dark.svg#gh-light-mode-only" width="88" alt="ARX">
+<img src="./.github/arx-mark-light.svg#gh-dark-mode-only" width="88" alt="ARX">
+
+# ARX Plugins
+
+**Extend every agent.**
+
+Plugins for ARX AI and other coding agents.
+
+</div>
+
+---
 
 Plugins for ARX AI and other coding agents. `plugins.json` is the list ARX AI shows under Settings → Tools. Each entry runs with one click there and needs [Node.js](https://nodejs.org) 22 or newer.
 
