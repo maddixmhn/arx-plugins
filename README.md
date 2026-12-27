@@ -9,6 +9,8 @@
 
 Plugins for ARX AI and other coding agents.
 
+[فارسی](README.fa.md)
+
 </div>
 
 ---
